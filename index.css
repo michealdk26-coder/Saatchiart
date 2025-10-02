@@ -1,0 +1,256 @@
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #fff;
+    max-width: 100vw;
+    overflow-x: hidden;
+}
+
+/* Responsive flex for nav and sections */
+.mike {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1.2rem;
+    margin: 1.5rem 0;
+}
+
+.green {
+    display: block;
+}
+
+.mike p,
+.mike .chike,
+.mike .chi,
+.mike .ch,
+.mike .chik,
+.mike .hike,
+.mike .chke,
+.mike .cat,
+.mike .cut,
+.mike .tuk {
+    margin: 0 0.5rem;
+    cursor: pointer;
+    transition: color 0.2s, text-decoration 0.2s;
+}
+.mike p:hover,
+.mike .chike:hover,
+.mike .chi:hover,
+.mike .ch:hover,
+.mike .chik:hover,
+.mike .hike:hover,
+.mike .chke:hover,
+.mike .cat:hover,
+.mike .cut:hover,
+.mike .tuk:hover {
+    text-decoration: underline red;
+    color: #b30000;
+}
+
+.imag {
+    background-image: url(./images/first\ image.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 350px;
+    width: 100%;
+    max-width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    position: relative;
+}
+.invest,
+.investe {
+    text-align: center;
+    margin: 0.5rem 0;
+    padding-top: 2rem;
+}
+.dike {
+    border: 2px solid #ccc;
+    max-width: 350px;
+    color: #222;
+    background: #fff;
+    margin: 1rem auto;
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    text-align: center;
+}
+
+.buty,
+.cod {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    margin: 2rem 0 1rem 0;
+}
+
+.king {
+    text-align: center;
+    margin: 2rem 0 1rem 0;
+}
+
+.Father {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+    margin: 2rem 0;
+}
+.Father > div {
+    min-width: 220px;
+    max-width: 320px;
+    flex: 1 1 220px;
+    background: #fafafa;
+    border-radius: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    padding: 1rem;
+    text-align: center;
+}
+
+.fog {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem 0;
+    background: #f8f8f8;
+    border-radius: 1rem;
+    padding: 1rem 0.5rem;
+}
+
+.sho {
+    background: #F1F1F1;
+    padding: 2rem 1rem;
+    border-radius: 1rem;
+    margin: 2rem 0;
+}
+.sho p {
+    text-align: center;
+    margin: 0.5rem 0;
+}
+.dok {
+    text-align: center;
+    margin: 0.5rem 0;
+}
+.chuks {
+    border: 2px solid #ccc;
+    background: #fff;
+    color: #222;
+    border-radius: 1rem;
+    padding: 1rem 1.5rem;
+    margin: 0.5rem auto;
+    flex: 1 1 220px;
+    min-width: 200px;
+    max-width: 320px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    word-break: break-word;
+}
+
+.grandpa {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+    margin: 2rem 0;
+}
+.grandpa > div {
+    background: #fafafa;
+    border-radius: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    padding: 1rem;
+    min-width: 220px;
+    max-width: 320px;
+    flex: 1 1 220px;
+    text-align: center;
+}
+
+.dif {
+    margin: 2rem 0 1rem 0;
+    text-align: center;
+}
+
+.nurse {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    margin: 2rem 0;
+}
+.nurse > div {
+    min-width: 220px;
+    max-width: 600px;
+    flex: 1 1 220px;
+    background: #fafafa;
+    border-radius: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    padding: 1rem;
+    text-align: center;
+}
+
+/* Responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+button {
+    border-radius: 0.5rem;
+    border: none;   
+    color: #fff;
+    padding: 0.5rem 1.2rem;
+    font-size: 1rem;
+    margin: 0.2rem 0.5rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+button:hover {
+    background: #341a8c;
+}
+
+/* Media Queries for responsiveness */
+@media (max-width: 991px) {
+    .Father, .grandpa, .nurse {
+        flex-direction: column;
+        align-items: center;
+    }
+    .buty, .cod, .fog {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 767px) {
+    .imag {
+        min-height: 200px;
+        padding: 1rem 0.5rem;
+    }
+    .dike {
+        max-width: 95vw;
+        padding: 0.5rem 1rem;
+    }
+    .sho {
+        padding: 1rem 0.5rem;
+    }
+    .chuks {
+        min-width: 140px;
+        width: 100%;
+        max-width: 95vw;
+        padding: 0.5rem 0.5rem;
+    }
+    .grandpa > div, .Father > div, .nurse > div {
+        min-width: 140px;
+        max-width: 95vw;
+        padding: 0.5rem 0.5rem;
+    }
+}
